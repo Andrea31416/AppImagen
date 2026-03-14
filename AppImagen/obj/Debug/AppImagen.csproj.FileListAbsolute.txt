@@ -1,0 +1,10 @@
+C:\Users\alex1\source\repos\AppImagen\AppImagen\bin\Debug\AppImagen.exe.config
+C:\Users\alex1\source\repos\AppImagen\AppImagen\bin\Debug\AppImagen.exe
+C:\Users\alex1\source\repos\AppImagen\AppImagen\bin\Debug\AppImagen.pdb
+C:\Users\alex1\source\repos\AppImagen\AppImagen\obj\Debug\AppImagen.csproj.AssemblyReference.cache
+C:\Users\alex1\source\repos\AppImagen\AppImagen\obj\Debug\AppImagen.Form1.resources
+C:\Users\alex1\source\repos\AppImagen\AppImagen\obj\Debug\AppImagen.Properties.Resources.resources
+C:\Users\alex1\source\repos\AppImagen\AppImagen\obj\Debug\AppImagen.csproj.GenerateResource.cache
+C:\Users\alex1\source\repos\AppImagen\AppImagen\obj\Debug\AppImagen.csproj.CoreCompileInputs.cache
+C:\Users\alex1\source\repos\AppImagen\AppImagen\obj\Debug\AppImagen.exe
+C:\Users\alex1\source\repos\AppImagen\AppImagen\obj\Debug\AppImagen.pdb
